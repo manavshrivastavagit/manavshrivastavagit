@@ -25,6 +25,8 @@ architecture through production, governance and handover.
 
 ---
 
+Tech talk at Eventex Startup Expo, Bengaluru, 2026.
+
 ## Book
 
 Author of **[AI at Scale: The Physics and Playbooks of Trillion-Parameter Systems](https://www.amazon.in/dp/B0GR1R17YR)**, on the infrastructure, economics, energy and physical constraints shaping trillion-parameter AI systems, and the playbooks for building and operating AI at scale. [Get it on Amazon](https://www.amazon.in/dp/B0GR1R17YR)
@@ -57,7 +59,7 @@ Live in-call nudges, RAG-based GenAI for grounded answers from enterprise knowle
 
 ### 3. Executive Conversational Dashboard: text-to-SQL analytics
 Plain-language questions turned into governed SQL on a real-time dashboard, with custom executive metrics, scheduled emailed reports and root cause analysis in the same conversation.
-`AWS` `ReactJS` `NodeJS API` `Amazon Bedrock` `Neo4j` `pgvector` `Power BI` `Terraform` `GitHub Actions`
+`AWS` `ReactJS` `NodeJS API` `Amazon Bedrock` `Neo4j` `pgvector` `Power BI` `Databricks Agent Bricks` `Databricks Genie` `Terraform` `GitHub Actions`
 
 ### 4. Telecom AI solutions on Google Cloud
 The same three use cases (AI voice training roleplay, live call AI copilot, executive conversational dashboard) delivered for another leading US telecom operator on Google Cloud Platform, adapting the AWS agentic architecture patterns to GCP.
