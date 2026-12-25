@@ -25,7 +25,7 @@ architecture through production, governance and handover.
 
 ---
 
-Tech talk at Eventex Startup Expo, 2026.
+[Tech talk at Eventex Startup Expo, 2026](https://lnkd.in/p/dBJkeST2).
 
 ## Book
 
