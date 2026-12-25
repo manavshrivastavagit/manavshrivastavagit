@@ -29,6 +29,8 @@ architecture through production, governance and handover.
 
 Author of **[AI at Scale: The Physics and Playbooks of Trillion-Parameter Systems](https://www.amazon.in/dp/B0GR1R17YR)**, on the infrastructure, economics, energy and physical constraints shaping trillion-parameter AI systems, and the playbooks for building and operating AI at scale. [Get it on Amazon](https://www.amazon.in/dp/B0GR1R17YR)
 
+Published paper: [Advanced Enterprise Voice Agents: Architecture, Implementation, and Strategic Impact](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pnl6W3MAAAAJ&citation_for_view=pnl6W3MAAAAJ:u-x6o8ySG0sC)
+
 ## About
 
 - 13+ years across consulting, architecture and engineering, with the last 5 years focused on AI, GenAI and agentic AI for Fortune 500 and global enterprise clients.
