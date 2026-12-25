@@ -1,61 +1,149 @@
 <div align="center">
 
-### **Manav Shrivastava**
+# Manav Shrivastava
 
-**Enterprise Solution Architect** · DS · ML · GenAI · LLMs · Systems
+### Enterprise Architecture & AI | AI Solution Architect | Enterprise AI Leader
 
----
+**Senior Manager, AI Solution Architecture and Delivery at AuxoAI · Bengaluru, India**
 
-**I design systems that scale and models that think.**
+I build production AI systems for global enterprises: agentic workflows, voice AI,
+RAG platforms and conversational analytics, from discovery and target-state
+architecture through production, governance and handover.
 
-Building the bridge between research and production—from training pipelines to APIs that serve them.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manav-shrivastava)
+[![Website](https://img.shields.io/badge/Visual%20CV-manavshrivastavagit.github.io-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://manavshrivastavagit.github.io)
+[![Email](https://img.shields.io/badge/Email-manavshrivastava%40hotmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manavshrivastava@hotmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/916362593846)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Manav_Shrivastava-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manav-shrivastava/)
-[![X](https://img.shields.io/badge/X-@manavshrivastva-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/manavshrivastva)
-
-</div>
-
----
-
-#### **Stack I ship with**
-
-| **ML & GenAI** | **Backend & APIs** | **Infra & Cloud** |
-|:---:|:---:|:---:|
-| PyTorch · TensorFlow · **LLMs** · **RAG** · **LangGraph** · **vLLM** · **NeMo** | Python · FastAPI · Django | **AWS** · **Azure** · **GCP** · Kubernetes · Docker |
-| LLM interfacing & training · inference at scale | Redis · Postgres · MySQL | Linux · Nginx · Git |
-
-*GenAI · scalability · production LLM systems*
-
-[![Skill Icons](https://skillicons.dev/icons?i=tensorflow,pytorch,py,aws,k8s,docker,django,fastapi,flask,redis,postgres,nginx,linux,git,bash,js)](https://skillicons.dev)
-
----
-
-#### **What I'm up to**
-
-- Contributing to **Hugging Face Transformers** (open source)
-- Building **GenAI** systems: **RAG**, **LangGraph**, **vLLM**, **NeMo** — interfacing, training, and scaling LLMs
-- Designing **ML systems** and **data pipelines** for **Azure** & **GCP**
-- Turning papers and prototypes into **production-grade**, scalable services
-
----
-
-#### **GitHub snapshot**
-
-<div align="center">
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=manavshrivastavagit&theme=dark&background=0D1117&border=30363D)](https://github.com/manavshrivastavagit)
-
-[![Top Langs](https://readme-stats-fast.vercel.app/api/top-langs/?username=manavshrivastavagit&layout=compact&theme=dark&bg_color=0D1117&border_color=30363D)](https://github.com/manavshrivastavagit)
-[![GitHub Stats](https://readme-stats-fast.vercel.app/api?username=manavshrivastavagit&show_icons=true&theme=dark&bg_color=0D1117&border_color=30363D&hide_border=true)](https://github.com/manavshrivastavagit)
-
-![Profile views](https://komarev.com/ghpvc/?username=manavshrivastavagit&color=58a6ff&style=flat-square&label=profile+views)
+![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![TOGAF](https://img.shields.io/badge/TOGAF%2010-Certified-5B21B6?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-Production-0F766E?style=flat-square)
 
 </div>
 
 ---
 
+## About
+
+- 13+ years across consulting, architecture and engineering, with the last 5 years focused on AI, GenAI and agentic AI for Fortune 500 and global enterprise clients.
+- I own solution architecture and delivery for enterprise AI portfolios worth $1M+, and I am the primary technical interface to client leadership.
+- Multi-cloud by practice, not by slideware: the same telecom AI use cases shipped on AWS for one operator and on Google Cloud for another, plus Azure AI Foundry and Copilot Studio systems in production.
+- I care about evaluation, guardrails and responsible AI controls as much as the demo. Every system below runs in production with real users.
+- TOGAF 10 and AWS Solutions Architect certified. Executive M.Tech in AI at IIT Bhilai (remote, 2026 to 2028) and ISB Strategic Digital Leadership & AI (2025 to 2026).
+
+---
+
+## Featured production AI work
+
+Nine production systems at AuxoAI. Clients are anonymised by sector.
+
+### 1. Training Assist: AI voice agent roleplay for support training
+Agents practise difficult calls against an AI voice agent roleplaying frustrated customers, with live coaching nudges, rubric-based scoring and reports for team leads, and call analytics. Built end to end on AWS with serverless and agentic systems for a leading US telecommunications company.
+**Impact:** 30% better training performance, 5% improvement in customer satisfaction (CSAT).
+`AWS` `AWS ROSA` `Python` `FastAPI` `ReactJS` `Amazon Bedrock` `Neo4j` `pgvector` `Amazon S3 Vectors` `Terraform` `GitHub Actions`
+
+### 2. Live Call AI Copilot: real-time agent assist
+Live in-call nudges, RAG-based GenAI for grounded answers from enterprise knowledge, a side-chat copilot agents query mid-call, and loyalty-based real-time retention offers.
+**Impact:** 50% faster customer query resolution, 5% improvement in customer retention.
+`AWS` `Kubernetes` `NodeJS` `Fastly` `ReactJS` `Amazon Bedrock` `Neo4j` `pgvector` `Terraform` `GitHub Actions`
+
+### 3. Executive Conversational Dashboard: text-to-SQL analytics
+Plain-language questions turned into governed SQL on a real-time dashboard, with custom executive metrics, scheduled emailed reports and root cause analysis in the same conversation.
+`AWS` `ReactJS` `NodeJS API` `Amazon Bedrock` `Neo4j` `pgvector` `Terraform` `GitHub Actions`
+
+### 4. Telecom AI solutions on Google Cloud
+The same three use cases (AI voice training roleplay, live call AI copilot, executive conversational dashboard) delivered for another leading US telecom operator on Google Cloud Platform, adapting the AWS agentic architecture patterns to GCP.
+`Google Cloud Platform` `Gemini Enterprise for Customer Experience (Google CX)`
+
+### 5. AI drawing to bill of materials and quotation generation
+Led discovery, MVP, production and handover for a leading US wholesale distribution company. Converts HVAC engineering drawings and PDFs into a structured bill of materials and customer quotations.
+**Impact:** 50% faster quotation and BOM generation than manual estimation.
+`GCP` `Vertex AI` `Gemini LLM` `MLOps` `LLMOps` `Python` `FastAPI` `React` `NodeJS` `Terraform`
+
+### 6. Enterprise semantic layer and knowledge graph
+Supply-chain semantic layer and knowledge graph for a leading US grocery retailer, exposed to internal agents through Model Context Protocol (MCP) and Agent-to-Agent (A2A) interfaces with executive chat, as a centralised foundation for agentic systems across the enterprise.
+`GCP` `BigQuery Graph` `Airflow` `Gemini LLM` `MCP` `A2A` `Python` `ReactJS` `Terraform`
+
+### 7. AI voice onboarding agent
+Outbound and inbound calls for new-employee IT onboarding at a leading US field service software company, integrated with Workday, ServiceNow, Jira via MCP and Slack via MCP.
+**Impact:** 50% faster IT onboarding with reduced manual IT effort.
+`LiveKit` `Azure Functions` `Python` `Workday` `ServiceNow` `Jira MCP` `Slack MCP` `Terraform` `GitHub Actions`
+
+### 8. AI support ticket triage system
+Automated email ticket triage for a life sciences software company, including photo and video attachment inspection and routing to product teams, human-in-the-loop review on low confidence, RAG over the knowledge base and chat-based metrics for managers.
+**Impact:** triage reduced from a 10-minute manual process to 10 seconds.
+`Microsoft Azure` `Bicep` `Ivanti API` `Azure Functions` `Azure Service Bus` `Azure Storage` `PostgreSQL` `pgvector` `Python`
+
+### 9. Marketing Hub agentic system
+Multi-agent system for marketing tasks at an enterprise software company, built on Microsoft Copilot Studio and Azure AI Foundry, integrated with Salesforce, Snowflake and Jira via MCP. Automated Jira task, epic, sprint and story management with real-time executive information for GTM planning and execution.
+`Microsoft Azure` `Azure AI Foundry agents` `Copilot Studio agents` `Salesforce Customer 360` `Snowflake` `Snowflake MCP` `Jira MCP` `Azure DevOps CI/CD`
+
+Plus an **AI-automated testing framework** for a leading US telecom operator, reducing QA cost 30% (`GCP` `ReactJS` `NodeJS` `Playwright` `Chrome DevTools MCP` `browser-use` `Locust` `k6` `Docker` `Kubernetes` `Terraform`), and 8+ proofs of concept and RFP responses led across AI voice, computer vision and AI governance platforms.
+
+---
+
+## Personal projects
+
+Building in public and in private, across every surface a user touches:
+
+| Project | What it is |
+|---|---|
+| **AI Note Taker** | AI note taking across a Chrome extension, web app, Android app and iOS app |
+| **AI Teammate** | An AI teammate platform for working alongside agents |
+| **Open Coder** | AI coding assistant as a VS Code and Antigravity extension |
+| **QA Test Automation** | AI-driven QA test automation platform |
+| **[mycli](https://github.com/manavshrivastavagit/mycli)** | Public open-source CLI project, 23 stars on GitHub |
+
+---
+
+## Tech stack
+
+**Cloud:** Microsoft Azure (Azure OpenAI, Azure AI Foundry, Copilot Studio, Fabric, Azure Data Lake, hub-and-spoke networking) · AWS (Bedrock, SageMaker, ROSA, S3 Vectors) · Google Cloud (Vertex AI, Gemini, BigQuery, Google CX)
+
+**AI and GenAI:** Agentic workflows · MCP and A2A · RAG pipelines · LLM orchestration (LangChain, LlamaIndex) · Voice AI (LiveKit) · Computer vision · Model evaluation and guardrails · Fine-tuning (LoRA, RLHF) · Prompt engineering · Responsible AI
+
+**Data:** Microsoft Fabric · Power BI · Databricks · Snowflake · BigQuery and BigQuery Graph · Apache Spark · Kafka · Neo4j · pgvector · PostgreSQL · MongoDB · Redis · GraphQL · Airflow
+
+**Backend and frontend:** Python · FastAPI · Node.js · Go · ReactJS · API and event-driven architecture · Distributed systems
+
+**DevOps and platforms:** Kubernetes · Docker · Terraform · Bicep · GitHub Actions · Azure DevOps CI/CD · MLflow · MLOps and LLMOps · Playwright · k6 · Locust
+
+**Enterprise integration:** ERP and CRM integration · Salesforce Customer 360 · Workday · ServiceNow · Jira and Slack via MCP
+
+---
+
+## Experience
+
+| Period | Role | Organisation | Notes |
+|---|---|---|---|
+| Nov 2024 to Present | Senior Manager, AI Solution Architecture and Delivery | AuxoAI, Bengaluru | Nine production AI systems above; $1M+ portfolios |
+| May 2024 to Nov 2024 | Principal Engineer | Wissen Technology, Bengaluru | Client project: Invenco by GVR; led teams of 12+ |
+| Jun 2020 to May 2024 | Senior Technical Lead | HCL Technologies | Client projects: Actian, Portland General Electric, Straumann Group; 150+ microservices migrated to AWS |
+| Dec 2018 to Apr 2020 | Senior Engineer | Enquero, Bengaluru | Client project: Atlassian; 500M+ events per month pipeline |
+| May 2018 to Dec 2018 | Senior Software Engineer | AdView Technology, Bengaluru | Backend scaled to 1M+ users |
+| Mar 2017 to Apr 2018 | Senior Software Engineer | Upskillist (previously Shaw Academy), Bengaluru | E-learning platform for 1M+ students |
+| Jan 2016 to Mar 2017 | Technical Team Lead | NewARCH Design Consultants, Bengaluru | Incubated EWA social-commerce product |
+| Sep 2013 to Dec 2015 | Co-Founder | Spike Internet Services LLP, Durg | Built Lajij and PetroCare platforms, 99.9% uptime |
+| Jun 2013 to Aug 2013 | Web Developer Intern | Plugmatter, Hyderabad | Internship |
+
+---
+
+## Certifications and education
+
+- **TOGAF 10** Enterprise Architecture · **AWS Certified Solutions Architect** · Google Cloud Generative AI · IBM Enterprise Design Thinking Practitioner · Stanford Machine Learning · Kubernetes
+- **Executive M.Tech, Artificial Intelligence**, IIT Bhilai, 2026 to 2028 (remote)
+- **Strategic Digital Leadership & Artificial Intelligence**, Indian School of Business (ISB), 2025 to 2026
+- **B.E., Computer Science & Engineering**, Chhattisgarh Engineering College (CSVTU), 2009 to 2013
+- AuxoAI Hackathon 2025 winner · Enquero Hackathon Q4 2019 winner
+
+---
+
 <div align="center">
 
-*"Scale the system in your head before you scale it in the cloud."* — Manav Shrivastava
+**Let us build production AI that survives contact with real users.**
+
+[LinkedIn](https://www.linkedin.com/in/manav-shrivastava) · [Visual CV](https://manavshrivastavagit.github.io) · [Email](mailto:manavshrivastava@hotmail.com) · [WhatsApp](https://wa.me/916362593846)
 
 </div>
