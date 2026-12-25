@@ -80,7 +80,7 @@ Outbound and inbound calls for new-employee IT onboarding at a leading US field 
 ### 8. AI support ticket triage system
 Automated email ticket triage for a life sciences software company, including photo and video attachment inspection and routing to product teams, human-in-the-loop review on low confidence, RAG over the knowledge base and chat-based metrics for managers.
 **Impact:** triage reduced from a 10-minute manual process to 10 seconds.
-`Microsoft Azure` `Microsoft Fabric` `Bicep` `Ivanti API` `Azure Functions` `Azure Service Bus` `Azure Storage` `PostgreSQL` `pgvector` `Python`
+`Microsoft Azure` `Microsoft Fabric` `Bicep` `Ivanti ITSM` `Azure Functions` `Azure Service Bus` `Azure Storage` `PostgreSQL` `pgvector` `Python`
 
 ### 9. Marketing Hub agentic system
 Multi-agent system for marketing tasks at an enterprise software company, built on Microsoft Copilot Studio and Azure AI Foundry, integrated with Salesforce, Snowflake and Jira via MCP. Automated Jira task, epic, sprint and story management with real-time executive information for GTM planning and execution.
