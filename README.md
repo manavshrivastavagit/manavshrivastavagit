@@ -4,7 +4,7 @@
 
 ### Enterprise Architecture & AI | AI Solution Architect | Enterprise AI Leader
 
-**Senior Manager, AI Solution Architecture and Delivery at AuxoAI · Bengaluru, India**
+**AI Solution Architecture and Delivery · Global Enterprise AI Leader**
 
 I build production AI systems for global enterprises: agentic workflows, voice AI,
 RAG platforms and conversational analytics, from discovery and target-state
@@ -37,7 +37,7 @@ architecture through production, governance and handover.
 
 ## Featured production AI work
 
-Nine production systems at AuxoAI. Clients are anonymised by sector.
+Nine production systems for global enterprises. Clients are anonymised by sector.
 
 ### 1. Training Assist: AI voice agent roleplay for support training
 Agents practise difficult calls against an AI voice agent roleplaying frustrated customers, with live coaching nudges, rubric-based scoring and reports for team leads, and call analytics. Built end to end on AWS with serverless and agentic systems for a leading US telecommunications company.
@@ -118,13 +118,13 @@ Building in public and in private, across every surface a user touches:
 
 | Period | Role | Organisation | Notes |
 |---|---|---|---|
-| Nov 2024 to Present | Senior Manager, AI Solution Architecture and Delivery | AuxoAI, Bengaluru | Nine production AI systems above; $1M+ portfolios |
-| May 2024 to Nov 2024 | Principal Engineer | Wissen Technology, Bengaluru | Client project: Invenco by GVR; led teams of 12+ |
+| Nov 2024 to Present | Senior Manager, AI Solution Architecture and Delivery | Global enterprise clients | Nine production AI systems above; $1M+ portfolios |
+| May 2024 to Nov 2024 | Principal Engineer | Wissen Technology | Client project: Invenco by GVR; led teams of 12+ |
 | Jun 2020 to May 2024 | Senior Technical Lead | HCL Technologies | Client projects: Actian, Portland General Electric, Straumann Group; 150+ microservices migrated to AWS |
-| Dec 2018 to Apr 2020 | Senior Engineer | Enquero, Bengaluru | Client project: Atlassian; 500M+ events per month pipeline |
-| May 2018 to Dec 2018 | Senior Software Engineer | AdView Technology, Bengaluru | Backend scaled to 1M+ users |
-| Mar 2017 to Apr 2018 | Senior Software Engineer | Upskillist (previously Shaw Academy), Bengaluru | E-learning platform for 1M+ students |
-| Jan 2016 to Mar 2017 | Technical Team Lead | NewARCH Design Consultants, Bengaluru | Incubated EWA social-commerce product |
+| Dec 2018 to Apr 2020 | Senior Engineer | Enquero | Client project: Atlassian; 500M+ events per month pipeline |
+| May 2018 to Dec 2018 | Senior Software Engineer | AdView Technology | Backend scaled to 1M+ users |
+| Mar 2017 to Apr 2018 | Senior Software Engineer | Upskillist (previously Shaw Academy) | E-learning platform for 1M+ students |
+| Jan 2016 to Mar 2017 | Technical Team Lead | NewARCH Design Consultants | Incubated EWA social-commerce product |
 | Sep 2013 to Dec 2015 | Co-Founder | Spike Internet Services LLP, Durg | Built Lajij and PetroCare platforms, 99.9% uptime |
 | Jun 2013 to Aug 2013 | Web Developer Intern | Plugmatter, Hyderabad | Internship |
 
@@ -136,7 +136,7 @@ Building in public and in private, across every surface a user touches:
 - **Executive M.Tech, Artificial Intelligence**, IIT Bhilai, 2026 to 2028 (remote)
 - **Strategic Digital Leadership & Artificial Intelligence**, Indian School of Business (ISB), 2025 to 2026
 - **B.E., Computer Science & Engineering**, Chhattisgarh Engineering College (CSVTU), 2009 to 2013
-- AuxoAI Hackathon 2025 winner · Enquero Hackathon Q4 2019 winner
+- Hackathon 2025 winner · Enquero Hackathon Q4 2019 winner
 
 ---
 
