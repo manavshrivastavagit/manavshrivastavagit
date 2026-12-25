@@ -131,7 +131,7 @@ Building in public and in private, across every surface a user touches:
 | May 2018 to Dec 2018 | Senior Software Engineer | AdView Technology | Backend scaled to 1M+ users |
 | Mar 2017 to Apr 2018 | Senior Software Engineer | Upskillist (previously Shaw Academy) | E-learning platform for 1M+ students |
 | Jan 2016 to Mar 2017 | Technical Team Lead | NewARCH Design Consultants | Incubated EWA social-commerce product |
-| Sep 2013 to Dec 2015 | Co-Founder | Spike Internet Services LLP, Durg | Built Lajij and PetroCare platforms, 99.9% uptime |
+| Sep 2013 to Dec 2015 | Co-Founder | Spike Internet Services LLP, Durg | Built Lajij and PetroCare platforms, 99.9% uptime; Municipal Property Tax Management System: centralized e-governance platform for property registration, demand generation, defaulter tracking, payment gateway integration, and revenue analytics |
 | Jun 2013 to Aug 2013 | Web Developer Intern | Plugmatter, Hyderabad | Internship |
 
 ---
