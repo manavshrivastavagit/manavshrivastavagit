@@ -25,6 +25,10 @@ architecture through production, governance and handover.
 
 ---
 
+## Book
+
+Author of **[AI at Scale: The Physics and Playbooks of Trillion-Parameter Systems](https://www.amazon.in/dp/B0GR1R17YR)**, on the infrastructure, economics, energy and physical constraints shaping trillion-parameter AI systems, and the playbooks for building and operating AI at scale. [Get it on Amazon](https://www.amazon.in/dp/B0GR1R17YR)
+
 ## About
 
 - 13+ years across consulting, architecture and engineering, with the last 5 years focused on AI, GenAI and agentic AI for Fortune 500 and global enterprise clients.
