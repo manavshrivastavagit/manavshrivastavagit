@@ -41,7 +41,7 @@ Author of **[AI at Scale: The Physics and Playbooks of Trillion-Parameter System
 
 ## Featured production AI work
 
-Nine production systems for global enterprises. Clients are anonymised by sector.
+Nine production systems for global enterprises.
 
 ### 1. Training Assist: AI voice agent roleplay for support training
 Agents practise difficult calls against an AI voice agent roleplaying frustrated customers, with live coaching nudges, rubric-based scoring and reports for team leads, and call analytics. Built end to end on AWS with serverless and agentic systems for a leading US telecommunications company.
