@@ -53,7 +53,7 @@ Agents practise difficult calls against an AI voice agent roleplaying frustrated
 ### 2. Live Call AI Copilot: real-time agent assist
 Live in-call nudges, RAG-based GenAI for grounded answers from enterprise knowledge, a side-chat copilot agents query mid-call, and loyalty-based real-time retention offers.
 **Impact:** 50% faster customer query resolution, 5% improvement in customer retention.
-`AWS` `Kubernetes` `NodeJS` `Fastly` `ReactJS` `Amazon Bedrock` `Neo4j` `pgvector` `Terraform` `GitHub Actions`
+`AWS` `Kubernetes` `NodeJS` `Fastify` `ReactJS` `Amazon Bedrock` `Neo4j` `pgvector` `Terraform` `GitHub Actions`
 
 ### 3. Executive Conversational Dashboard: text-to-SQL analytics
 Plain-language questions turned into governed SQL on a real-time dashboard, with custom executive metrics, scheduled emailed reports and root cause analysis in the same conversation.
